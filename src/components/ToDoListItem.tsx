@@ -2,7 +2,7 @@ import React from "react";
 import { PencilIcon, TickIcon } from "./icons";
 import TrashIcon from "./icons/TrashIcon";
 import { useDispatch } from "react-redux";
-import { removeTodo, toggleTodo } from "@/store/todoSlice";
+import { editTodo, removeTodo, toggleTodo } from "@/store/todoSlice";
 
 interface ToDoListItemProp {
   id: string;
@@ -27,7 +27,11 @@ const ToDoListItem: React.FC<ToDoListItemProp> = ({
   };
 
   const editToDo = () => {
-    //
+    const newTitle = prompt("enter neww to do text", toDoText);
+
+    if (newTitle && newTitle.trim() !== "") {
+      dispatch(editTodo({ id, title: newTitle }));
+    }
   };
 
   return (
