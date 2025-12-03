@@ -1,15 +1,11 @@
 import AddToDo from "@/components/AddToDo";
+import CompletedToDos from "@/components/CompletedToDos";
 import Container from "@/components/Container";
 import Header from "@/components/Header";
 import { CheckIcon, DocumentIcon, ListIcon } from "@/components/icons";
-import { RootState } from "@/store";
-import { useDispatch, useSelector } from "react-redux";
+import ToDoList from "@/components/ToDoList";
 
 const Home = () => {
-  const todos = useSelector((state: RootState) => state.todo.items);
-
-  console.log(todos);
-
   return (
     <div>
       <Header />
@@ -32,7 +28,7 @@ const Home = () => {
           iconSize={32}
           title="to-do list"
         >
-          <></>
+          <ToDoList />
         </Container>
 
         <Container
@@ -42,7 +38,7 @@ const Home = () => {
           iconSize={32}
           title="completed"
         >
-          <></>
+          <CompletedToDos />
         </Container>
       </div>
     </div>
