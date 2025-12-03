@@ -1,6 +1,7 @@
 import React from "react";
 
 interface ContainerProp {
+  children: React.ReactNode;
   icon: React.ElementType;
   iconSize: number;
   iconColor: string;
@@ -9,6 +10,7 @@ interface ContainerProp {
 }
 
 const Container: React.FC<ContainerProp> = ({
+  children,
   icon: Icon,
   iconSize,
   iconColor = "white",
@@ -29,6 +31,8 @@ const Container: React.FC<ContainerProp> = ({
       </div>
 
       <hr className="border-t border-gray-300 my-4" />
+
+      <div>{children}</div>
     </div>
   );
 };

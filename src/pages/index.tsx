@@ -1,3 +1,4 @@
+import AddToDo from "@/components/AddToDo";
 import Container from "@/components/Container";
 import Header from "@/components/Header";
 import { CheckIcon, DocumentIcon, ListIcon } from "@/components/icons";
@@ -20,7 +21,9 @@ const Home = () => {
           iconColor="#fff"
           iconSize={32}
           title="add item"
-        ></Container>
+        >
+          <AddToDo />
+        </Container>
 
         <Container
           icon={ListIcon}
@@ -28,7 +31,9 @@ const Home = () => {
           iconColor="#fff"
           iconSize={32}
           title="to-do list"
-        ></Container>
+        >
+          <></>
+        </Container>
 
         <Container
           icon={CheckIcon}
@@ -36,7 +41,9 @@ const Home = () => {
           iconColor="#fff"
           iconSize={32}
           title="completed"
-        ></Container>
+        >
+          <></>
+        </Container>
       </div>
     </div>
   );
